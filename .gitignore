@@ -1,0 +1,11 @@
+.env
+state.json
+.state-*
+.models/
+.browser-profile/
+__pycache__/
+*.pyc
+*.jsonl
+.pytest_cache/
+venv/
+.venv/

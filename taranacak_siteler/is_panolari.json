@@ -1,0 +1,125 @@
+{
+ "aciklama": "API/RSS ile taranan iş panoları ve şirket ilan altyapıları (ATS).",
+ "panolar": [
+  {
+   "ad": "Remotive",
+   "tur": "remotive",
+   "url": "https://remotive.com/api/remote-jobs",
+   "not": "Uzaktan ilanlar; candidate_required_location alanı"
+  },
+  {
+   "ad": "RemoteOK",
+   "tur": "remoteok",
+   "url": "https://remoteok.com/api",
+   "not": "Uzaktan ilanlar"
+  },
+  {
+   "ad": "Himalayas",
+   "tur": "himalayas",
+   "url": "https://himalayas.app/jobs/api",
+   "not": "locationRestrictions alanı"
+  },
+  {
+   "ad": "Jobicy",
+   "tur": "jobicy",
+   "url": "https://jobicy.com/api/v2/remote-jobs",
+   "not": "geo: europe, poland, turkey, anywhere"
+  },
+  {
+   "ad": "We Work Remotely",
+   "tur": "rss",
+   "url": "https://weworkremotely.com/remote-jobs.rss",
+   "not": "RSS"
+  },
+  {
+   "ad": "Working Nomads",
+   "tur": "workingnomads",
+   "url": "https://www.workingnomads.com/api/exposed_jobs/",
+   "not": "Uzaktan ilanlar"
+  },
+  {
+   "ad": "Arbeitnow",
+   "tur": "arbeitnow",
+   "url": "https://www.arbeitnow.com/api/job-board-api",
+   "not": "Avrupa; remote alanı"
+  },
+  {
+   "ad": "Jobspresso",
+   "tur": "rss",
+   "url": "https://jobspresso.co/feed/?post_type=job_listing",
+   "not": "RSS"
+  },
+  {
+   "ad": "Remote.co",
+   "tur": "rss",
+   "url": "https://remote.co/remote-jobs/feed/",
+   "not": "RSS"
+  },
+  {
+   "ad": "EU Remote Jobs",
+   "tur": "rss",
+   "url": "https://euremotejobs.com/feed/?post_type=job_listing",
+   "not": "Avrupa uzaktan, RSS"
+  },
+  {
+   "ad": "LinkedIn (python-jobspy)",
+   "tur": "jobspy",
+   "url": "https://www.linkedin.com/jobs",
+   "not": "arama_sorgulari.json"
+  },
+  {
+   "ad": "Indeed PL/TR (python-jobspy)",
+   "tur": "jobspy",
+   "url": "https://pl.indeed.com",
+   "not": "arama_sorgulari.json"
+  },
+  {
+   "ad": "Greenhouse",
+   "tur": "ats",
+   "url": "https://boards-api.greenhouse.io/v1/boards/{slug}/jobs",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Lever",
+   "tur": "ats",
+   "url": "https://api.lever.co/v0/postings/{slug}",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Ashby",
+   "tur": "ats",
+   "url": "https://api.ashbyhq.com/posting-api/job-board/{slug}",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Workable",
+   "tur": "ats",
+   "url": "https://apply.workable.com/api/v1/widget/accounts/{slug}",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "SmartRecruiters",
+   "tur": "ats",
+   "url": "https://api.smartrecruiters.com/v1/companies/{slug}/postings",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Recruitee",
+   "tur": "ats",
+   "url": "https://{slug}.recruitee.com/api/offers/",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Personio",
+   "tur": "ats",
+   "url": "https://{slug}.jobs.personio.de/xml",
+   "not": "sirketler.json"
+  },
+  {
+   "ad": "Breezy HR",
+   "tur": "ats",
+   "url": "https://{slug}.breezy.hr/json",
+   "not": "sirketler.json"
+  }
+ ]
+}

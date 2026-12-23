@@ -1,0 +1,236 @@
+{
+ "aciklama": "Hesap açılıp profilden başvurulan platformlar (ilan API'si yok). Bot bunları ayda bir hatırlatır; Greenhouse/Ashby/Lever sayfası olanlar sirketler.json'da ayrıca taranır.",
+ "platformlar": [
+  {
+   "title": "AI Trainer / Expert (Math, Coding, Generalist)",
+   "company": "Outlier (Scale AI)",
+   "url": "https://app.outlier.ai/opportunities",
+   "location": "Uzaktan: Polonya ✓ Türkiye ✓",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 95,
+   "note": "Resmi ülke listesinde Polonya ve Türkiye var; kimlik: Türk pasaportu yeter",
+   "verified": "✔ ülke listesi kontrol edildi"
+  },
+  {
+   "title": "STEM / Math projects ($40-125+/saat)",
+   "company": "DataAnnotation",
+   "url": "https://www.dataannotation.tech",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 92,
+   "note": "Matematik/YL derecesiyle STEM projeleri; ödeme PayPal",
+   "verified": "✔ ücret sayfası kontrol edildi"
+  },
+  {
+   "title": "Mathematician Talent Network ($40-75/saat)",
+   "company": "Mercor",
+   "url": "https://work.mercor.com/jobs/list_AAABnJ0BfkepVYhBI7hH_5wP/mathematician-talent-network",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 90,
+   "note": "Sürekli açık başvuru; matematik soru yazma/kanıt değerlendirme",
+   "verified": "arama sonucunda açık görünüyor"
+  },
+  {
+   "title": "Mathematics Expert",
+   "company": "Mercor",
+   "url": "https://work.mercor.com/jobs/list_AAABoKMjug1fFXpwuDdIZ6TO/mathematics-expert",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 88,
+   "note": "Snorkel'deki işine çok benzer",
+   "verified": "arama sonucunda açık görünüyor"
+  },
+  {
+   "title": "Mathematics Expert (Master's/PhD)",
+   "company": "Mercor",
+   "url": "https://work.mercor.com/jobs/list_AAABmuJrPiYVYCvkt1BKeJ_p/mathematics-expert-masters-phds",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 80,
+   "note": "YL derecen var (CS); matematik lisansı artı",
+   "verified": "durumu başvururken kontrol et"
+  },
+  {
+   "title": "Mathematics Expert – AI Trainer",
+   "company": "Mercor (Remotive ilanı)",
+   "url": "https://remotive.com/remote/jobs/artificial-intelligence/mathematics-expert-ai-trainer-4953654",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 82,
+   "note": "Aynı ağın farklı ilanı",
+   "verified": "-"
+  },
+  {
+   "title": "AI Training for Mathematics (Freelance, Remote)",
+   "company": "Alignerr",
+   "url": "https://builtin.com/job/ai-training-mathematics-freelance-remote/3521033",
+   "location": "Uzaktan (ABD öncelikli)",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 65,
+   "note": "Bazı ilanlar 'Remote Global', bazıları ABD; başvurmadan önce bak",
+   "verified": "ülke şartı belirsiz"
+  },
+  {
+   "title": "Subject Matter Expert, Mathematics",
+   "company": "Alignerr",
+   "url": "https://job-boards.greenhouse.io/alignerr/jobs/4859225007",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 62,
+   "note": "Ülke şartını ilanda kontrol et",
+   "verified": "-"
+  },
+  {
+   "title": "Math Expert Community",
+   "company": "Snorkel AI",
+   "url": "https://snorkel.ai/expert-community/math/",
+   "location": "Şu an sadece ABD",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 40,
+   "note": "Eski hesabın varsa giriş yapıp proje var mı bak; yeni başvuru ABD'ye kısıtlı",
+   "verified": "✔ sayfada ABD şartı var"
+  },
+  {
+   "title": "AI Trainer / Freelance Data Annotator",
+   "company": "Mindrift (Toloka)",
+   "url": "https://apply.workable.com/toloka-annotators/jobs/view/6B386E4B43.md",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 75,
+   "note": "C1 İngilizce + lisans diploması istiyor",
+   "verified": "-"
+  },
+  {
+   "title": "Freelance Annotator (English) – AI Trainer",
+   "company": "Mindrift (Toloka)",
+   "url": "https://apply.workable.com/toloka-annotators/jobs/view/7CDCE85CAB.md",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 70,
+   "note": "Görev başı ödeme, ~$20/saat'e kadar",
+   "verified": "-"
+  },
+  {
+   "title": "Mindrift – tüm açık projeler",
+   "company": "Mindrift",
+   "url": "https://mindrift.ai",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 72,
+   "note": "Matematik/STEM ve Türkçe dil projelerine bak",
+   "verified": "-"
+  },
+  {
+   "title": "AI Prompt Evaluator with Turkish (Work from Home)",
+   "company": "TELUS Digital",
+   "url": "https://jobs.telusdigital.com/tr_TR/MoroccoCareers/PipelineDetail/AI-Prompt-Evaluator-with-Turkish-Work-from-Home/59617",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 70,
+   "note": "C1 Türkçe + B2 İngilizce; ülke şartını kontrol et",
+   "verified": "-"
+  },
+  {
+   "title": "Personalized Internet Assessor – Turkish",
+   "company": "TELUS Digital",
+   "url": "https://jobs.telusinternational.com/pl_PL/careers/PipelineDetail/Personalized-Internet-Assessor-Turkish-TR/22492",
+   "location": "Türkiye (son 3-5 yıl ikamet şartı)",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 20,
+   "note": "⚠ Türkiye'de ikamet şartı: şu an uygun değilsin",
+   "verified": "✔ şart kontrol edildi"
+  },
+  {
+   "title": "Geliştirici/AI eğitmeni (Coding & Math)",
+   "company": "Turing",
+   "url": "https://www.turing.com",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 60,
+   "note": "Python ve matematik projeleri; sınav var",
+   "verified": "-"
+  },
+  {
+   "title": "Çok dilli AI projeleri (Türkçe)",
+   "company": "OneForma (Pactera)",
+   "url": "https://www.oneforma.com",
+   "location": "Uzaktan",
+   "cat": "Türkçe dil işi",
+   "contract": "Freelance",
+   "fit": 60,
+   "note": "Türkçe veri toplama/değerlendirme projeleri sık açılıyor",
+   "verified": "-"
+  },
+  {
+   "title": "CrowdGen (Appen) projeleri",
+   "company": "Appen",
+   "url": "https://crowdgen.com",
+   "location": "Uzaktan",
+   "cat": "AI eğitimi",
+   "contract": "Freelance",
+   "fit": 50,
+   "note": "Türkçe arama/reklam değerlendirme projeleri",
+   "verified": "-"
+  },
+  {
+   "title": "Türkçe öğretmenliği",
+   "company": "Preply",
+   "url": "https://preply.com/en/teach",
+   "location": "Uzaktan",
+   "cat": "Türkçe dil işi",
+   "contract": "Freelance",
+   "fit": 55,
+   "note": "Komisyon %18-33, ilk ders %100; yavaş başlar",
+   "verified": "✔ komisyon sayfası kontrol edildi"
+  },
+  {
+   "title": "Türkçe / matematik öğretmenliği",
+   "company": "italki",
+   "url": "https://teach.italki.com",
+   "location": "Uzaktan",
+   "cat": "Türkçe dil işi",
+   "contract": "Freelance",
+   "fit": 50,
+   "note": "Türkçe öğretmeni olarak profil aç",
+   "verified": "-"
+  },
+  {
+   "title": "Türkçe-İngilizce çevirmen",
+   "company": "Gengo",
+   "url": "https://gengo.com/translators/",
+   "location": "Uzaktan",
+   "cat": "Türkçe dil işi",
+   "contract": "Freelance",
+   "fit": 50,
+   "note": "Çeviri sınavı var",
+   "verified": "-"
+  },
+  {
+   "title": "Freelance: veri analizi, Excel/Power BI, TR-EN çeviri",
+   "company": "Upwork",
+   "url": "https://www.upwork.com/nx/search/jobs/?q=turkish",
+   "location": "Uzaktan",
+   "cat": "Veri/Analiz",
+   "contract": "Freelance",
+   "fit": 55,
+   "note": "Türkçe ve Excel/Power BI işleri; ilk müşteriyi bulmak zaman alır",
+   "verified": "-"
+  }
+ ]
+}

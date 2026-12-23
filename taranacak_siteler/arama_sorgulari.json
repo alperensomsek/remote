@@ -1,0 +1,1403 @@
+{
+ "aciklama": "LinkedIn / Indeed aramaları (python-jobspy). Aralık 2026 taramasında kullanılan sorgular + AI eğitimi eklemeleri.",
+ "sorgular": [
+  {
+   "terim": "AML",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "KYC",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Amazon",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Google",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Turkish speaking",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Türkçe",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "associate",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "audit",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "barista English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "business intelligence",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "client onboarding",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "content moderation",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "controls analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "data",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "data operations",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "due diligence",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "financial crime",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "hotel English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "internal controls",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "investigation specialist",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "junior analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "operations",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "payments operations",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "picker packer",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "production worker English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "regulatory reporting",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "reporting specialist",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "risk",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "risk operations",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "specialist English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "warehouse English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "warehouse worker",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "junior data analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "compliance",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "fraud analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "SQL",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Power BI",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "Excel",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "customer support English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "trust and safety",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "sanctions",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "quality assurance analyst",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "back office",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "operations associate",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "delivery driver English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "cleaner English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "kitchen assistant English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "retail English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "event staff English",
+   "konum": "Warsaw, Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": false,
+   "indeed_ulke": "poland",
+   "grup": "Varşova"
+  },
+  {
+   "terim": "AI trainer Turkish",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI trainer mathematics",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI trainer",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI trainer",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI trainer",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI tutor mathematics",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI tutor",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AML analyst",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "KYC",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "KYC analyst",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Power BI",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "SQL",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish content moderator",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish customer success remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish customer support",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish data annotator",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish evaluator",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish language AI",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish language",
+   "konum": "EMEA",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish linguist",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish speaker",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish speaking remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish translator remote",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "Germany",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "germany",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "analyst",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "annotator",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "compliance analyst remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "compliance",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "content moderator Turkish remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "content reviewer",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "customer support Turkish remote",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "customer support",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "data analyst remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "data analyst",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "data annotation remote",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "data annotation",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "data annotation",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "fraud",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "fraud analyst",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "junior data analyst",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "math expert AI training",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "mathematics reviewer AI",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "mathematics",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "moderator",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "müşteri temsilcisi evden",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "operations analyst",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "prompt evaluator Turkish",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote KYC analyst",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote compliance",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote content moderator",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote customer support Turkish",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote data analyst",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote junior data analyst",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "search quality rater Turkish",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "trust and safety analyst",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "trust and safety remote",
+   "konum": "Poland",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "poland",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "uzaktan",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "veri analisti",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "RLHF",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "LLM evaluator",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "generalist AI trainer",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "mathematics AI trainer",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "math expert remote contract",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "AI data trainer",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish AI trainer",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "Turkish linguist remote",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "statistics AI trainer",
+   "konum": "Worldwide",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "prompt writer",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "model evaluation",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "math tutor online",
+   "konum": "European Union",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "math tutor online",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "evden çalışma",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "uzaktan veri girişi",
+   "konum": "Turkey",
+   "siteler": [
+    "linkedin",
+    "indeed"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "turkey",
+   "grup": "Uzaktan"
+  },
+  {
+   "terim": "remote operations associate",
+   "konum": "Europe",
+   "siteler": [
+    "linkedin"
+   ],
+   "uzaktan": true,
+   "indeed_ulke": "",
+   "grup": "Uzaktan"
+  }
+ ]
+}

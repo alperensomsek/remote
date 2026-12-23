@@ -1,0 +1,8 @@
+python-jobspy
+fastembed
+patchright
+cryptography
+requests
+python-dotenv
+numpy
+pytest
