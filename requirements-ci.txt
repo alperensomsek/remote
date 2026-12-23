@@ -34,7 +34,7 @@ py_rust_stemmers==0.1.8
 pycparser==3.12
 pydantic==2.14.4
 pydantic_core==2.50.5
-pyee==14.0.0
+pyee==16.1.1
 python-dateutil==4.0.0
 python-dotenv==1.2.4
 python-jobspy==1.5.0
