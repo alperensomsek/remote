@@ -38,6 +38,10 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+          # Zamanlanmış iş saatlerce kuyrukta bekleyebiliyor; tetiklendiği andaki eski commit yerine
+          # en güncel hafızayla başla (yoksa önceki çalışmanın gönderdiği ilanlar tekrar gelir).
+          ref: main
+          fetch-depth: 40   # state_merge.py hafızanın son sürümlerini okur
 
       - name: Check secrets
         env:
@@ -64,6 +68,12 @@ jobs:
 
       - name: Tests
         run: python -m pip install -q pytest==9.2.0 && python -m pytest -q tests
+
+      # Hafıza bir yerde ezilmiş olsa bile daha önce gönderilen ilan (başlık + şirket) bir daha gönderilmez.
+      - name: Merge sent-job memory
+        env:
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: python state_merge.py 30
 
       # Yalnızca AI modelleri önbelleğe alınır (~3 GB, ilk çalışmada bir kez iner). Anahtar sabit
       # (restore-keys yok): bir çalışma sonrakilere değiştirilmiş model dosyası bırakamaz.
