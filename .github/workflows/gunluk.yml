@@ -41,7 +41,7 @@ jobs:
           # Zamanlanmış iş saatlerce kuyrukta bekleyebiliyor; tetiklendiği andaki eski commit yerine
           # en güncel hafızayla başla (yoksa önceki çalışmanın gönderdiği ilanlar tekrar gelir).
           ref: main
-          fetch-depth: 40   # state_merge.py hafızanın son sürümlerini okur
+          fetch-depth: 0    # state_merge.py hafızanın bütün geçmişini okur
 
       - name: Check secrets
         env:
@@ -73,7 +73,7 @@ jobs:
       - name: Merge sent-job memory
         env:
           STATE_KEY: ${{ secrets.STATE_KEY }}
-        run: python state_merge.py 30
+        run: python state_merge.py 300
 
       # Yalnızca AI modelleri önbelleğe alınır (~3 GB, ilk çalışmada bir kez iner). Anahtar sabit
       # (restore-keys yok): bir çalışma sonrakilere değiştirilmiş model dosyası bırakamaz.
@@ -88,6 +88,7 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           STATE_KEY: ${{ secrets.STATE_KEY }}
+          SHARE_KEY: ${{ secrets.SHARE_KEY }}     # botlar arası tekrar engeli (üç repoda aynı)
           PYTHONUNBUFFERED: '1'
           HF_HUB_DISABLE_SYMLINKS_WARNING: '1'
           MINUTES: ${{ github.event.inputs.dakika || '300' }}
@@ -99,7 +100,9 @@ jobs:
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: state
-          path: state.json.enc
+          path: |
+            state.json.enc
+            sent_hashes.txt
           retention-days: 1
           if-no-files-found: ignore
 
@@ -130,6 +133,14 @@ jobs:
           git reset --hard origin/main
           cp incoming/state.json.enc state.json.enc
           git add state.json.enc
+          # Diğer botların okuduğu imzalı liste: yalnızca 32 haneli hex satırlar kabul edilir.
+          if [ -f incoming/sent_hashes.txt ]; then
+            if grep -qvE '^[0-9a-f]{32}$' incoming/sent_hashes.txt; then
+              echo "::warning::sent_hashes.txt biçimi bozuk; atlandı."
+            else
+              cp incoming/sent_hashes.txt sent_hashes.txt && git add sent_hashes.txt
+            fi
+          fi
           if git diff --staged --quiet; then
             echo "Hafızada değişiklik yok."
           else
