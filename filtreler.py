@@ -287,9 +287,25 @@ POLISH_STOPWORDS = set("i w z na się sie do dla oraz jest że ze nie od jak po 
 TURKISH_STOPWORDS = set("ve bir için ile bu olarak çok veya olan iş deneyim aranan ilgili sahip tercihen".split())
 POLISH_CHARS_RE = re.compile(r"[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]")
 LETTERS_RE = re.compile(r"[a-zA-ZąćęłńóśźżĄĆĘŁŃÓŚŹŻ]")
+_SAYI = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10,
+         "bir": 1, "iki": 2, "üç": 3, "dört": 4, "beş": 5, "altı": 6, "yedi": 7, "sekiz": 8, "dokuz": 9}
 YEARS_RE = re.compile(
-    r"(?:at least|min(?:imum|\.)?|over|more than)?\s*(\d{1,2})\s*(?:\+|-|–|to)?\s*(\d{1,2})?\s*\+?\s*"
-    r"(?:years?|yrs?)",
+    r"(?<![\w.])(\d{1,2}|" + "|".join(_SAYI) + r")\s*(?:\+|plus)?\s*(?:(?:-|–|to|or)\s*\d{1,2}\s*\+?\s*)?"
+    r"(?:\(\d{1,2}\)\s*)?(?:years?|yrs?|yıl|sene)\b",
+    re.I,
+)
+# Sayının yakınında bunlardan biri varsa tecrübe şartıdır (24.12.2026: "5+ years in data analysis" kaçıyordu)
+EXP_CTX_RE = re.compile(
+    r"experience|\bexp\b|background|track record|professional|industry|relevant|hands[- ]on|proven|"
+    r"progressive|demonstrated|practical|post[- ]?(qualification|graduate)|working (in|as|with|on)|"
+    r"work(ed|ing)? (in|as|with)|years?\s+(in|of|as|within|at)\b|in (a |an )?(similar|related|comparable)|"
+    r"deneyim|tecrübe|tecrube",
+    re.I,
+)
+# Şirket tanıtımı / süre ifadesi: tecrübe şartı değil
+NOT_EXP_RE = re.compile(
+    r"\b(ago|old|founded|history|anniversary|in business|warranty|guarantee|contract (length|term)|our (team|company|"
+    r"firm|founders?)|we('ve| have)( been)?|the company has|for (over|more than) \d+ years,)\b|yıldır|yaşında",
     re.I,
 )
 UOP_RE = re.compile(r"umow\w* o prac\w*|\buop\b|employment contract|contract of employment|permanent contract|"
@@ -323,6 +339,22 @@ def sozlesme(text: str) -> str:
     return "/".join(parts)
 
 
+# 26.12.2026: kullanıcıya gelen ilanların çoğu avukatlık, satış, klinik, İK ya da bulut/ML mühendisliği
+# gibi CV'siyle ilgisiz işlerdi. Bunlar başlıktan elenir.
+ROLE_REJECT_RE = re.compile(
+    r"\b(counsel|lawyer|attorney|paralegal|solicitor|antitrust|litigation|sales|account executive|business development|"
+    r"recruit\w*|talent acquisition|sourcer|copywrit\w*|marketing|demand gen\w*|accountant|bookkeep\w*|"
+    r"payroll|actuar\w*|clinical|pharmacovigilance|medical|nurse|physician|pharmacist|therap\w*|psycholog\w*|"
+    r"teacher|hr|human resources|people partner|collections?|debt|telesales|designer|ux|devops|sre|"
+    r"site reliability|hardware|mechanical|electrical|civil|chemist\w*|biolog\w*|statistical programmer)\b",
+    re.I,
+)
+TECH_ROLE_RE = re.compile(r"\b(engineer\w*|developer|programmer|scientist|fde)\b", re.I)
+JUNIOR_TITLE_RE = re.compile(r"\b(junior|jr\.?|entry[- ]level|graduate|associate)\b", re.I)
+AI_GIG_TITLE_RE = re.compile(r"\b(ai (trainer|tutor)|prompt (writer|engineer)|annotat\w*|data label\w*|rater|"
+                             r"llm (evaluator|trainer)|rlhf)\b", re.I)
+
+
 def title_prefilter(title: str) -> str:
     """Ret sebebi; uygunsa boş string."""
     t = title or ""
@@ -340,19 +372,32 @@ def title_prefilter(title: str) -> str:
     for lang in BANNED_LANGUAGES:
         if re.search(rf"\b{lang}\b", t, re.I):
             return f"başlıkta yabancı dil ({lang})"
+    if AI_GIG_TITLE_RE.search(t):
+        return ""  # AI eğitimi (ör. "Financial Analyst - AI Trainer"): alan ne olursa olsun bakılır
+    m = ROLE_REJECT_RE.search(t)
+    if m:
+        return f"alan dışı ({m.group(0).lower()})"
+    m = TECH_ROLE_RE.search(t)
+    if m and not JUNIOR_TITLE_RE.search(t):
+        return f"mühendislik ({m.group(0).lower()})"
     return ""
 
 
 def required_years(text: str):
-    """'3-5 years of experience' -> 3, 'at least 5 years' -> 5. Bulamazsa None."""
+    """'3-5 years of experience' -> 3, '5+ years in data analysis' -> 5, 'Experience: six years' -> 6,
+    'en az 5 yıl deneyim' -> 5. Birden çok şart varsa en yükseği. Bulamazsa None."""
+    t = text[:20000]
     found = []
-    for m in YEARS_RE.finditer(text[:20000]):
-        ctx = text[m.start(): m.end() + 60].lower()
-        if "experience" not in ctx and "exp." not in ctx and "background" not in ctx:
+    for m in YEARS_RE.finditer(t):
+        if not EXP_CTX_RE.search(t[max(0, m.start() - 50): m.end() + 70]):
             continue
-        if SOFT_CONTEXT_RE.search(text[max(0, m.start() - 40): m.end() + 60]):
+        cumle = re.split(r"[.!?;\n]", t[max(0, m.start() - 45): m.start()])[-1]  # yalnızca aynı cümle
+        if NOT_EXP_RE.search(cumle + " " + t[m.end(): m.end() + 30]):
             continue
-        lo = int(m.group(1))
+        if SOFT_CONTEXT_RE.search(t[max(0, m.start() - 40): m.end() + 60]):
+            continue
+        n = m.group(1).lower()
+        lo = _SAYI.get(n) or int(n)
         if 0 < lo <= 15:
             found.append(lo)
     return max(found) if found else None
@@ -405,7 +450,7 @@ def hard_reject(job: dict, kova: str = "") -> str:
                 return f"teknoloji ({name})"
 
     years = required_years(text)
-    if years is not None and years > MAX_YEARS_EXPERIENCE:
+    if years is not None and years >= MAX_YEARS_EXPERIENCE:
         return f"{years}+ yıl tecrübe"
 
     if SADECE_B2B_ELE and kova == VARSOVA and sozlesme(text) == "B2B":

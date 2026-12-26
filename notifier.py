@@ -84,7 +84,7 @@ class Telegram:
     def ilan_mesaji(job: dict, sira: int | None = None) -> str:
         e = lambda v, n=200: html.escape(str(v or "")[:n])
         p = job.get("puan", 0)
-        bant = "🟢 Çok uygun" if p >= 75 else ("🟡 Uygun" if p >= 60 else "🟠 Olabilir")
+        bant = "🟢 Çok uygun" if p >= 75 else "🟡 Uygun"  # 60 altı gönderilmez (config.MIN_PUAN)
         ai = job.get("ai") or {}
         ai_txt = ""
         if ai.get("okuma") is not None:

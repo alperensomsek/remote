@@ -24,13 +24,17 @@ TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()  # boşsa bota yazdığın ilk mesajdan bulunur
 
 # --- Eleme / puan -----------------------------------------------------------------------------
-MIN_PUAN = int(os.getenv("MIN_PUAN", "50"))          # Telegram'a gitmesi için gereken puan (0-100); 23.12.2026 ayarı
-MAX_YEARS_EXPERIENCE = 5                              # Bundan fazla yıl tecrübe isteyen ilan elenir
+MIN_PUAN = int(os.getenv("MIN_PUAN", "60"))          # Telegram'a gitmesi için gereken puan (0-100); 26.12.2026: 50 çok gevşekti
+# AI'ın ilanı CV ile yan yana okuyup verdiği uyum (0-1). Kural puanı tek başına baraja taşıyamasın diye ayrıca istenir;
+# anlamsal benzerlik çok yüksekse (≥ MIN_AI_ANLAMSAL) okuması biraz düşük ilan da geçer.
+MIN_AI_OKUMA = float(os.getenv("MIN_AI_OKUMA", "0.40"))
+MIN_AI_ANLAMSAL = 0.70
+MAX_YEARS_EXPERIENCE = 5                              # Bu kadar ya da daha fazla yıl tecrübe isteyen ilan elenir (5+ = ret)
 SADECE_B2B_ELE = _env_bool("SADECE_B2B_ELE", True)    # Varşova ilanı yalnızca B2B veriyorsa ele (UoP/zlecenie iste)
 BLACK_LIST_COMPANIES: list[str] = []                  # Bu şirketlerin ilanları gönderilmez
 
 # --- Gönderim ---------------------------------------------------------------------------------
-GUNLUK_LIMIT = int(os.getenv("GUNLUK_LIMIT", "120"))  # Bir çalışmada en fazla kaç ilan (kalan kuyrukta bekler)
+GUNLUK_LIMIT = int(os.getenv("GUNLUK_LIMIT", "30"))   # Bir çalışmada en fazla kaç ilan (en yüksek puanlılar; kalan kuyrukta bekler)
 KUYRUK_TTL_GUN = 10
 PLATFORM_HATIRLATMA_GUN = 30                          # AI platformları listesini kaç günde bir hatırlat
 

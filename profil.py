@@ -45,7 +45,12 @@ SKILL_VOCAB = ['.net', '5 whys', 'accounting', 'agile', 'ai', 'airflow', 'altery
  'quality control', 'r', 'react', 'reporting', 'rest api', 'risk assessment', 'risk management', 'rlhf',
  'root cause analysis', 'salesforce', 'sap', 'sas', 'scrum', 'selenium', 'servicenow', 'six sigma', 'sla',
  'snowflake', 'sop', 'sox', 'spark', 'spss', 'sql', 'statistics', 'tableau', 'terraform', 'training', 'turkish',
- 'typescript', 'vba', 'vlookup', 'vs code']
+ 'typescript', 'vba', 'vlookup', 'vs code',
+ # 26.12.2026: CV'de olmayan yaygın kurumsal programlar ("bilinmeyen araç" cezası için)
+ 'workday', 'netsuite', 'quickbooks', 'xero', 'hubspot', 'zendesk', 'figma', 'photoshop', 'autocad', 'matlab',
+ 'stata', 'google ads', 'shopify', 'wordpress', 'dynamics 365', 'guidewire', 'murex', 'bloomberg terminal',
+ 'veeva', 'medidata', 'actimize', 'fenergo', 'world-check', 'archer', 'onetrust', 'blackline', 'hyperion',
+ 'anaplan', 'adobe analytics', 'google analytics', 'mixpanel', 'amplitude', 'informatica']
 
 # Yeniden sıralayıcıya (bge-reranker-v2-m3) "soru" olarak verilen kısa profil. Uzun metin bu modelde kötü sonuç verdi
 # (23.12.2026 testi): kısa ve yoğun tut.

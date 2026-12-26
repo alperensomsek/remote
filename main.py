@@ -28,7 +28,8 @@ import requests
 
 import filtreler as F
 from config import (ATS_ESZAMANLI, ATS_KESIF_LIMIT, ATS_KESIF_TEKRAR_GUN, GUNLUK_LIMIT, ILAN_MAX_YAS_GUN,
-                    JOBSPY_SAAT, JOBSPY_SONUC, KUYRUK_TTL_GUN, MIN_PUAN, PLATFORM_HATIRLATMA_GUN, PUBLIC_LOG,
+                    JOBSPY_SAAT, JOBSPY_SONUC, KUYRUK_TTL_GUN, MIN_AI_ANLAMSAL, MIN_AI_OKUMA, MIN_PUAN,
+                    PLATFORM_HATIRLATMA_GUN, PUBLIC_LOG,
                     SEEN_TTL_DAYS, SENT_TTL_DAYS, SITE_KLASORU)
 from notifier import Telegram
 from state import JobState, canonical_url
@@ -244,15 +245,31 @@ class Bot:
             self.state.mark_seen(j["url"])
             if dump:
                 dump.write(json.dumps({k: v for k, v in j.items() if k != "description"}, ensure_ascii=False) + "\n")
-            if j["puan"] >= self.args.min_puan:
+            if self.baraj_gecer(j):
                 self.state.add_pending(j)
         if dump:
             dump.close()
         self.gonder()
 
+    def baraj_gecer(self, j: dict) -> bool:
+        """Puan barajı + AI okuması + güncel başlık kuralları. Kuyruktaki eski ilanlar da bununla süzülür
+        (eski 50 barajıyla kuyruğa girmiş ilanlar gönderilmez)."""
+        if j.get("puan", 0) < self.args.min_puan or F.title_prefilter(j.get("title", "")):
+            return False
+        if j.get("years") is not None and j["years"] >= F.MAX_YEARS_EXPERIENCE:
+            return False
+        ai = j.get("ai") or {}
+        if ai.get("okuma") is None:  # yeniden sıralayıcı çalışmadıysa yalnızca puan
+            return True
+        return ai["okuma"] >= MIN_AI_OKUMA or (ai.get("anlamsal") or 0) >= MIN_AI_ANLAMSAL
+
     def gonder(self):
         bekleyen = sorted(self.state.pending.items(), key=lambda kv: -kv[1]["job"].get("puan", 0))
         bekleyen = [(k, v) for k, v in bekleyen if not self.state.is_sent(v["job"]["title"], v["job"].get("company", ""))]
+        elenen = [k for k, v in bekleyen if not self.baraj_gecer(v["job"])]
+        for k in elenen:
+            self.state.pending.pop(k, None)
+        bekleyen = [(k, v) for k, v in bekleyen if k not in elenen]
         secilen = bekleyen[: self.args.limit] if self.args.limit else bekleyen
         kova = Counter(v["job"].get("kova", "") for _, v in secilen)
         bugun = datetime.now().strftime("%d.%m.%Y")

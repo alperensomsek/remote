@@ -51,7 +51,16 @@ KATEGORILER = [
 SKILL_PATTERNS = {s: re.compile(rf"(?<![\w.#+]){re.escape(s)}(?![\w#+])", re.I) for s in P.SKILL_VOCAB}
 IGNORED_FOR_COVERAGE = {"english", "polish", "german", "turkish", "microsoft office", "reporting", "ai", "training"}
 CV_SKILLS = set(P.CV_SKILLS)
+# Python bilen biri için doğal sayılan kütüphaneler ve genel kavramlar: "bilinmeyen araç" cezası almaz.
+GENEL_ARACLAR = {"pandas", "numpy", "jupyter", "pytest", "api", "rest api", "html", "css", "bash", "linux", "kpi",
+                 "lean", "scrum", "confluence", "sla", "pivot tables", "vlookup", "data warehouse", "etl"}
 
+
+# Türkçe gerçekten isteniyorsa (başlıkta ya da "native/fluent Turkish", "Turkish-speaking" gibi) bonus verilir.
+TURKCE_SART_RE = re.compile(r"\b(turkish|türkçe|turkce)\b", re.I)
+TURKCE_SART_RE_DESC = re.compile(
+    r"\b(native|fluent|fluency in|proficien\w* in|speak\w*|command of|knowledge of)\s+(?:\w+\s+){0,2}turkish\b"
+    r"|\bturkish[- ](speaking|speaker|native|language skills?|market)\b|türkçe (bilen|konuşan)", re.I)
 
 MUHENDIS_RE = re.compile(r"\b(engineer\w*|developer|scientist|researcher|architect)\b", re.I)
 
@@ -62,7 +71,8 @@ def kategori(title: str, desc: str = "") -> tuple[str, int]:
             continue  # "LLM Engineer" AI eğitimi (trainer/annotator) işi değil
         if re.search(pat, title or "", re.I):
             return ad, puan
-    for ad, pat, puan in KATEGORILER[:3]:
+    # Açıklamaya bakılırken Türkçe kategorisi atlanır: dil listesinde "Turkish" geçen her ilan Türkçe iş değildir.
+    for ad, pat, puan in (KATEGORILER[0], KATEGORILER[2]):
         if len(re.findall(pat, (desc or "")[:4000], re.I)) >= 3:
             return ad, puan // 2
     return "Diğer", 0
@@ -138,7 +148,7 @@ class Eslestirici:
         etiket = []
         if re.search(r"\b(junior|jr\.?|entry[- ]level|graduate|associate|no experience)\b", title, re.I):
             bonus += 6
-        if re.search(r"\bturkish\b|türkçe|turkce|\btürk", text, re.I):
+        if TURKCE_SART_RE.search(title) or TURKCE_SART_RE_DESC.search(desc[:20000]):
             bonus += 10
             etiket.append("Türkçe")
         if kat == "AI eğitimi":
@@ -150,6 +160,13 @@ class Eslestirici:
             bonus += 4
         if kova.startswith("Uzaktan · PL/TR"):
             bonus += 4
+        # CV'de olmayan araç/programlar (26.12.2026: "değişik programlar isteyen" ilanlar geliyordu).
+        # İlki tolere edilir, sonrası her biri -5, en fazla -20.
+        gercek_eksik = [m for m in missing if m not in GENEL_ARACLAR]
+        ceza = min(20, 5 * max(0, len(gercek_eksik) - 1))
+        if ceza:
+            bonus -= ceza
+            etiket.append(f"{len(gercek_eksik)} bilinmeyen araç")
         if job.get("card_only"):
             bonus -= 5
             etiket.append("sadece kart")

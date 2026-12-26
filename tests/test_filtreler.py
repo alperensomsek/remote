@@ -144,3 +144,46 @@ def test_more_countries_rejected():
 def test_us_states_rejected():
     assert not kova(title="Compliance Specialist", location="Texas", remote=True)[0]
     assert not kova(title="Compliance Specialist", location="San Francisco Bay Area", remote=True)[0]
+
+
+import pytest  # noqa: E402
+
+
+@pytest.mark.parametrize("text,beklenen", [
+    ("At least 7 years of experience in banking.", 7),
+    ("5+ years in data analysis or a similar role.", 5),
+    ("Experience: 6 years in compliance.", 6),
+    ("You bring five years of hands-on work with SQL.", 5),
+    ("Minimum 3-5 years of relevant experience.", 3),
+    ("en az 5 yıl deneyim", 5),
+    ("2+ years of experience with Excel.", 2),
+    ("Founded 20 years ago, we have grown to 300 people.", None),
+    ("We've been fully remote for 10 years.", None),
+    ("5 years of experience is a plus.", None),
+])
+def test_required_years_variants(text, beklenen):
+    assert F.required_years(text) == beklenen
+
+
+def test_five_years_is_rejected():
+    job = {"title": "Data Analyst", "description": EN + " 5+ years in data analysis or a similar role."}
+    assert "5+ yıl" in F.hard_reject(job, F.U_AVR)
+
+
+@pytest.mark.parametrize("title", [
+    "Associate Counsel", "Digital Sales Representative with Turkish - English", "Snowflake Data Engineer",
+    "LLM Engineer — Post-Training (Remote - Turkey)", "Talent Recruiter", "Debt Collections Advisor",
+    "Associate (Employee Lifecycle), EMEA HR Operations (m/f/d)", "Pharmacovigilance Associate",
+    "Freelance Copywriters & Editors", "Data Scientist", "Associate in Antitrust",
+])
+def test_unrelated_titles_rejected(title):
+    assert F.title_prefilter(title)
+
+
+@pytest.mark.parametrize("title", [
+    "Financial Analyst - AI Trainer", "Associate, Compliance", "Trust & safety specialist, Warsaw",
+    "Data Analyst", "Junior Python Developer", "Python Coding AI Trainer", "Remote Audio Tasks – Turkish Language",
+    "Business Analyst - Fraud & PCI Risk Solutions", "Junior Reports Developer", "Prompt Engineer - AI Trainer",
+])
+def test_fitting_titles_kept(title):
+    assert F.title_prefilter(title) == ""
